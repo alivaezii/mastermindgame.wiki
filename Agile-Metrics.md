@@ -30,6 +30,13 @@ Metrics covered:
 
 ---
 
+<img width="704" height="464" alt="output" src="https://github.com/user-attachments/assets/fb4f9c4b-c723-44ec-933c-a6f5a982dbef" />
+
+
+
+
+---
+
 ### 🟩 Sprint 2 – Burndown (11.11.2025 – 24.11.2025)
 
 **Total Story Points:** 22  
@@ -55,6 +62,9 @@ Metrics covered:
 
 ---
 
+<img width="704" height="464" alt="output2" src="https://github.com/user-attachments/assets/c72916d8-61c3-47f7-94db-932c135317be" />
+
+---
 ### 🟨 Sprint 3 – Burndown (25.11.2025 – 12.12.2025)
 
 **Total Story Points:** 23  
@@ -82,7 +92,10 @@ Metrics covered:
 | 11–12.12 | 0           | Ready for final submission                 |
 
 ---
+<img width="704" height="464" alt="output3" src="https://github.com/user-attachments/assets/109ce438-a2bd-4f1b-8fb2-1fda6eb7d321" />
 
+
+---
 ## ⚡ 2. Team Velocity
 
 Velocity represents the amount of work (in Story Points) completed in each sprint.
@@ -96,7 +109,10 @@ Velocity represents the amount of work (in Story Points) completed in each sprin
 Despite exams and Master thesis disposition, the team kept a **stable and predictable velocity** across all three sprints.
 
 ---
+<img width="704" height="464" alt="output4" src="https://github.com/user-attachments/assets/eafa299a-b581-4ed8-8a95-5a57ac08e2f9" />
 
+
+---
 ## 📈 3. Cumulative Progress
 
 Total Story Points completed over time:
@@ -110,7 +126,10 @@ Total Story Points completed over time:
 The cumulative trend shows steady, incremental delivery with no major scope creep and no rollover work between sprints.
 
 ---
+<img width="702" height="464" alt="output5" src="https://github.com/user-attachments/assets/5bfff1d7-bca6-46ee-80ad-72931d21fed7" />
 
+
+---
 ## ✔ Overall Agile Assessment
 
 - All three sprints were completed with 100% of committed Story Points.  
