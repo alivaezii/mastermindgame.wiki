@@ -1,0 +1,94 @@
+<p align="center">
+  <h1>🎮 Mastermind Game – Agile Project Hub</h1>
+  <p>Software Engineering ILV · FH Campus Wien</p>
+  <p><strong>Agile · SCRUM · Incremental Delivery</strong></p>
+</p>
+
+---
+
+## 📌 Project Overview
+
+The Mastermind Game is developed within an Agile & SCRUM framework, focusing on iterative delivery, continuous improvement, and high-quality software engineering practices.  
+This Wiki documents the **process**, not the installation steps (which are available in the repository README).
+
+---
+
+## 🧭 Agile Development Focus
+
+This project emphasizes:
+
+- Sprint-based planning and incremental implementation  
+- Continuous integration & automated testing  
+- Regular reviews and retrospectives  
+- Clear DoR/DoD definitions  
+- Code quality, maintainability, and team collaboration  
+
+The Wiki provides a structured view of how the team applied Agile principles across sprints.
+
+---
+
+## 🕘 Project History (Java → Python Migration)
+
+During Sprint 1, the team identified major blockers related to limited experience with Java and inconsistent progress.  
+In the Sprint 1 Retrospective, the team decided unanimously to **migrate the project from Java to Python**, considering:
+
+- Teamwide fluency in Python  
+- Faster development and better code quality  
+- Strong testing ecosystem (pytest, coverage, CI)  
+- Improved maintainability
+
+Full reasoning is documented here:  
+➡️ **[Sprint Retrospectives](Retrospectives)**  
+(Source: Sprint 1 Retrospective Meeting Summary) :contentReference[oaicite:0]{index=0}
+
+---
+
+## 📂 Sprint Documentation
+
+Below you will find the sprint-level breakdowns, each containing backlog items, acceptance criteria, tasks, DoR/DoD evolution, and lessons learned.
+
+- ▶️ **[Sprint 1 – Planning, CLI draft & Migration Decision](Sprint-1)**
+- ▶️ **[Sprint 2 – Python Implementation, Testing & CI/CD](Sprint-2)**
+
+Sprint 3 (GUI & UX Enhancements) is planned and will follow the same Agile structure.
+
+---
+
+## 🔄 SCRUM Artefacts (Project-Level)
+
+### Definition of Ready (DoR)
+A backlog item is ready when:
+- User story written  
+- Acceptance criteria defined  
+- Testability assured  
+- Dependencies clarified  
+- Estimated by the team  
+
+### Definition of Done (DoD)
+A backlog item is considered done when:
+- Code implemented & reviewed  
+- Tests added (unit/coverage)  
+- Linting & formatting executed  
+- CI pipeline passes successfully  
+- Documented in the respective sprint page  
+
+---
+
+## 📊 Agile Workflow (Process)
+
+
+---
+
+## 📝 Documentation Structure
+
+This Wiki provides:
+
+- Sprint-by-sprint analysis  
+- Backlogs & acceptance criteria  
+- Retro outcomes and improvement items  
+- DoR/DoD progress  
+- Process-level decisions (like tech migration)  
+
+Team information is documented globally in the Wiki Footer.
+
+---

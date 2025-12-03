@@ -1,6 +1,0 @@
-# 🧠 Mastermind Game – Sprint 1 & Sprint 2 Documentation  
-**Project:** Mastermind Game – Python Migration & Enhancement  
-**Sprints Covered:** Sprint 1 + Sprint 2  
-**Tech Stack:** Python 3.11, argparse, pytest, pytest-cov, black, flake8, isort, GitHub Actions
-
-
