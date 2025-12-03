@@ -22,4 +22,10 @@ GitHub does not support Mermaid line charts, so burndown data is shown using tab
 | 7   | 0  |
 
 **ASCII Trend**
-
+20 ┤████████████████
+18 ┤███████████████
+15 ┤████████████
+12 ┤█████████
+9 ┤██████
+5 ┤███
+0 ┤
