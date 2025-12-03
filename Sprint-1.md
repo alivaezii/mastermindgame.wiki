@@ -85,6 +85,7 @@ Migrate the Mastermind game from Java to Python 3.11 and deliver a fully functio
 ## 3. Sprint 1 Deliverables
 
 | Area | Deliverable |
+|------|---------------|
 | Engine | Core game engine (`engine.py`) |
 | Tests | Full engine test suite, >90% coverage |
 | CI | GitHub Actions CI + pre-commit hooks |
@@ -92,6 +93,9 @@ Migrate the Mastermind game from Java to Python 3.11 and deliver a fully functio
 | Documentation | Initial README and workflow notes |
 
 
+---
+
+![1WhatsApp Bild 2025-11-05 um 18 16 18_e2af1aa2](https://github.com/user-attachments/assets/5fec193a-58b3-4724-bef1-9e6770499250)
 
 ---
 
@@ -103,7 +107,4 @@ Migrate the Mastermind game from Java to Python 3.11 and deliver a fully functio
 - README updated  
 - Code review approved  
 
----
-
-![1WhatsApp Bild 2025-11-05 um 18 16 18_e2af1aa2](https://github.com/user-attachments/assets/5fec193a-58b3-4724-bef1-9e6770499250)
 
