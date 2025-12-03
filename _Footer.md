@@ -3,7 +3,7 @@
 <div align="center">
 
 ### Mastermind Game – Team Information
-A student software engineering project at FH Campus Wien  
+A student software engineering project at Hochschule Campus Wien  
 Sprint-based development following **SCRUM**
 
 <br>
@@ -23,7 +23,7 @@ Sprint-based development following **SCRUM**
 [Mastermindgame on GitHub](https://github.com/alivaezi/mastermindgame)
 
 #### Last Updated
-`{{DATE}}`
+2025
 
 </div>
 
