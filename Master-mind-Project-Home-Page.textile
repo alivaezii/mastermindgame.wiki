@@ -1,6 +1,7 @@
 <p align="center">
   <h1>🎮 Mastermind Game – Agile Project Hub</h1>
-  <p>Software Engineering ILV · FH Campus Wien</p>
+  <p>Software Engineering ILV · Hochschule Campus Wien</p>
+  <p> Professor · FH-Hon.Prof. Mag. Dipl.-Ing. Dr.techn. Wolfgang Radinger-Peer, MBA</p>
   <p><strong>Agile · SCRUM · Incremental Delivery</strong></p>
 </p>
 
@@ -29,8 +30,8 @@ The Wiki provides a structured view of how the team applied Agile principles acr
 
 ## 🕘 Project History (Java → Python Migration)
 
-During Sprint 1, the team identified major blockers related to limited experience with Java and inconsistent progress.  
-In the Sprint 1 Retrospective, the team decided unanimously to **migrate the project from Java to Python**, considering:
+During Sprint 0, the team identified major blockers related to limited experience with Java and inconsistent progress.  
+In the Sprint 0 Retrospective, the team decided unanimously to **migrate the project from Java to Python**, considering:
 
 - Teamwide fluency in Python  
 - Faster development and better code quality  
@@ -39,7 +40,7 @@ In the Sprint 1 Retrospective, the team decided unanimously to **migrate the pro
 
 Full reasoning is documented here:  
 ➡️ **[Sprint Retrospectives](Retrospectives)**  
-(Source: Sprint 1 Retrospective Meeting Summary) :contentReference[oaicite:0]{index=0}
+(Source: Sprint 0 Retrospective Meeting Summary) :contentReference[oaicite:0]{index=0}
 
 ---
 
