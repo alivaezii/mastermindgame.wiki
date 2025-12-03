@@ -85,6 +85,7 @@ Achieve ≥ 90% total test coverage, complete CLI testing, finalize CI workflow,
 ## 4. Sprint 2 Burndown Summary
 
 | Day | Remaining Points |
+|----------|-------------|
 | 1   | 16 |
 | 3   | 12 |
 | 5   | 10 |
@@ -119,6 +120,8 @@ Achieve ≥ 90% total test coverage, complete CLI testing, finalize CI workflow,
 - CI workflow green  
 - README updated  
 - PR reviewed & merged  
+
+---
 ![WhatsApp Bild 2025-12-02 um 18 19 14_cbebc59a](https://github.com/user-attachments/assets/21f21850-7180-4a75-83d7-4cb8152aa3a7)
 
 ---
