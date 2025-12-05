@@ -119,11 +119,7 @@ This sprint also aimed to finalize documentation (Wiki), consolidate retrospecti
 
 <img width="1600" height="1568" alt="Screenshot 2025-12-05 140747" src="https://github.com/user-attachments/assets/046ac75a-4490-4bf7-8ff9-5aff99d2f85f" />
 
-<img width="1602" height="1558" alt="Screenshot 2025-12-05 140838" src="https://github.com/user-attachments/assets/0a837867-4669-4987-89e2-3c5049cafdcf" />
-<img width="1594" height="1556" alt="Screenshot 2025-12-05 141830" src="https://github.com/user-attachments/assets/c70577d6-affe-4da6-b039-66f4c5c3b4ff" />
-<img width="1590" height="1564" alt="Screenshot 2025-12-05 141855" src="https://github.com/user-attachments/assets/5e2b3e1d-7190-49a9-b481-7d6ce2f16436" />
-<img width="1594" height="1560" alt="Screenshot 2025-12-05 141915" src="https://github.com/user-attachments/assets/0648add3-8664-4a1d-8c7b-a74380b3e1ca" />
-<img width="1592" height="1544" alt="Screenshot 2025-12-05 142001" src="https://github.com/user-attachments/assets/c6f83d5a-d195-41a9-9ea9-6ee58e9ee23c" />
+<img width="1200" height="1200" alt="photo-grid" src="https://github.com/user-attachments/assets/2c3150e4-283d-4f1c-8732-809b652fde80" />
 
 
 
