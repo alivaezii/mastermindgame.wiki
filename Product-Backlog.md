@@ -1,148 +1,171 @@
-# 📘 Product Backlog – Final Version
-This Product Backlog summarizes all functional and technical requirements of the **Mastermind Game** project.  
-Backlog items are grouped by **Epics** and prioritized using the **MoSCoW** method:
+# 📘 Product Backlog
 
-- **M (Must-have)** – Essential for core functionality
-- **S (Should-have)** – Important but not critical
-- **C (Could-have)** – Optional enhancements
-- **W (Won’t-have)** – Out of scope for this version
+This Product Backlog summarizes all functional and technical requirements of the **Mastermind Game** project.  
+Items are grouped by **Epics**, prioritized with the **MoSCoW** method, and aligned with official **Story Points** used in Sprint 1–3.
+
+Story Points reference:  
+- Sprint 1 → **23 SP**  
+- Sprint 2 → **22 SP**  
+- Sprint 3 → **23 SP**
 
 A ✔ symbol indicates completed items.
 
 ---
 
 # 🧩 EPIC 1 — Game Logic (Engine)
+**Total Story Points in this Epic: 8 SP (completed in Sprint 1)**
 
-### **MUST**
-- ✔ Implement core bulls & cows logic  
-- ✔ Validate input values (length, alphabet, duplicates)  
-- ✔ Generate secret code dynamically  
-- Add edge-case validation (e.g., empty input, special characters)
+### MUST
+| Item | Status | SP |
+|------|--------|----|
+| Implement core bulls & cows logic | ✔ | **8 SP** |
+| Validate input values (length/alphabet/duplicates) | ✔ | included |
+| Generate secret code dynamically | ✔ | included |
+| Add edge-case validation (empty input, invalid symbols) | Pending | – |
 
-### **SHOULD**
-- Add difficulty modes (easy / medium / hard)  
+### SHOULD
+- Add difficulty modes (easy/medium/hard)  
 - Add configurable attempt limits  
 
-### **COULD**
+### COULD
 - Support custom rule sets  
 - Add “learning mode” with hints  
 
-### **WON’T**
-- AI-based solver (future research)
+### WON’T
+- AI-based solver  
 
 ---
 
 # 💻 EPIC 2 — CLI & User Interaction
+**Total Story Points: 5 SP (Sprint 1) + 6 SP (Sprint 2)**
 
-### **MUST**
-- ✔ Implement CLI interface  
-- ✔ Add arguments: `--length`, `--alphabet`, `--allow-duplicates`  
-- ✔ Validate CLI inputs  
-- ✔ Display bulls & cows results properly  
+### MUST
+| Item | Status | SP |
+|------|--------|----|
+| Implement CLI interface | ✔ | **5 SP** |
+| Add CLI arguments (`--length`, `--alphabet`, `--allow-duplicates`) | ✔ | included |
+| Validate CLI inputs | ✔ | included |
+| Display bulls & cows results | ✔ | included |
 
-### **SHOULD**
-- Improve error messages & UX feedback  
+### SHOULD
+| Item | Status | SP |
+|------|--------|----|
+| Improve error messages & UX | ✔ | **6 SP** |
 
-### **COULD**
-- Add colorized CLI output  
-- Add history of guesses (scrollable)
+### COULD
+- Add colored CLI output  
+- Add guess history display  
 
-### **WON’T**
-- Full TUI (text UI with animations)
+### WON’T
+- Full animated TUI  
 
 ---
 
-# 🖥️ EPIC 3 — GUI (Graphical User Interface)
+# 🖥️ EPIC 3 — GUI (Graphical Interface)
+**Total Story Points: 13 SP (Sprint 3)**
 
-### **MUST**
-- ✔ Create initial GUI prototype (input + output area)  
-- ✔ Integrate GUI with engine logic  
+### MUST
+| Item | Status | SP |
+|------|--------|----|
+| Create GUI prototype (input/output) | ✔ | **13 SP** |
+| Integrate GUI with engine | ✔ | included |
 
-### **SHOULD**
-- Finalize GUI design and layout (Sprint 4)  
+### SHOULD
+- Final GUI layout  
 - Add restart & exit buttons  
-- Add validation prompts  
+- Add validation dialogs  
 
-### **COULD**
-- Add color themes  
-- Add animations / transitions  
-- Add sound effects  
+### COULD
+- Color themes  
+- Animations / transitions  
+- Sound effects  
 
-### **WON’T**
-- Mobile app version (out of scope)
+### WON’T
+- Mobile version  
 
 ---
 
 # 🧪 EPIC 4 — Quality Assurance (Tests, Linting, CI/CD)
+**Total Story Points: 10 SP (Sprint 1) + 8 SP (Sprint 2)**
 
-### **MUST**
-- ✔ Implement unit tests for engine  
-- ✔ Integrate pytest & pytest-cov  
-- ✔ Set up GitHub Actions for CI  
-- ✔ Enforce black, isort, and flake8 formatting  
-- ✔ Maintain ≥80% coverage for core logic  
+### MUST
+| Item | Status | SP |
+|------|--------|----|
+| Implement unit tests | ✔ | included in **10 SP** |
+| Integrate pytest / pytest-cov | ✔ | included |
+| Setup GitHub Actions CI (lint + tests) | ✔ | included |
+| Enforce black, isort, flake8 | ✔ | included |
+| Maintain ≥80% test coverage | ✔ | included |
 
-### **SHOULD**
-- Add integration tests (CLI ↔ engine)  
-- Implement GUI smoke tests  
+### SHOULD
+| Item | Status | SP |
+|------|--------|----|
+| Add integration tests | ✔ | **8 SP** |
+| Add GUI smoke test | Pending | – |
 
-### **COULD**
-- Add full E2E GUI tests  
-- Add mutation testing  
+### COULD
+- Mutation testing  
+- Full E2E GUI tests  
 
-### **WON’T**
-- Full performance testing
+### WON’T
+- Performance testing  
 
 ---
 
 # 🐳 EPIC 5 — Deployment & Dockerization
+**Total Story Points: 5 SP (Sprint 3)**
 
-### **MUST**
-- ✔ Create Dockerfile  
-- ✔ Ensure CLI works inside container  
-- ✔ Document Docker usage in README  
+### MUST
+| Item | Status | SP |
+|------|--------|----|
+| Create Dockerfile | ✔ | **5 SP** |
+| Ensure CLI runs inside container | ✔ | included |
+| Add Docker usage in README | ✔ | included |
 
-### **SHOULD**
-- Add optional GUI support in Docker (X11/VNC)  
+### SHOULD
+- Add GUI support in Docker (optional X11/VNC)
 
-### **COULD**
+### COULD
 - Multi-stage build optimization  
-- Docker Compose for extended scenarios  
+- Docker Compose scenarios  
 
-### **WON’T**
-- Kubernetes deployment
+### WON’T
+- Kubernetes deployment  
 
 ---
 
 # 📝 EPIC 6 — Documentation & Project Structure
+**Total Story Points: 5 SP (Sprint 3)**
 
-### **MUST**
-- ✔ Sprint 1, 2, and 3 documentation  
-- ✔ Create Agile Hub as Home page  
-- ✔ Add Retrospectives (Retro 0–3)  
-- ✔ Move team section to Footer  
-- ✔ Improve Wiki navigation (Sidebar)  
+### MUST
+| Item | Status | SP |
+|------|--------|----|
+| Sprint 1–3 documentation | ✔ | **5 SP** |
+| Create Agile Hub Home page | ✔ | included |
+| Add Retrospectives (0–3) | ✔ | included |
+| Move team section to Footer | ✔ | included |
+| Improve Sidebar navigation | ✔ | included |
 
-### **SHOULD**
-- Add Agile metrics (burndown, velocity)  
-- Add architecture diagram (high-level)  
+### SHOULD
+- Add Agile metrics (velocity, burndown)  
+- Add architecture diagram  
 
-### **COULD**
-- Add contributor guidelines  
-- Add code architecture deep-dive page  
+### COULD
+- Contributor guidelines  
+- Code architecture deep-dive  
 
-### **WON’T**
-- Multi-language Wiki support
+### WON’T
+- Multi-language Wiki  
 
 ---
 
 # 📊 Backlog Completion Summary
 
-| Epic | Status |
-|------|---------|
+| Epic | Completion |
+|------|------------|
 | EPIC 1 – Game Logic | 80% |
 | EPIC 2 – CLI & UX | 90% |
-| EPIC 3 – GUI | 40% (prototype complete) |
+| EPIC 3 – GUI | 40% |
 | EPIC 4 – QA & CI | 85% |
 | EPIC 5 – Docker | 90% |
 | EPIC 6 – Documentation | 100% |
@@ -150,8 +173,10 @@ A ✔ symbol indicates completed items.
 ---
 
 # ✔ Overall Project Status
-- **Core features:** Completed  
-- **Documentation:** Completed  
+- **Core engine:** Completed  
+- **CLI:** Completed  
 - **Dockerization:** Completed  
-- **GUI prototype:** Completed (Final GUI in Sprint 4 if needed)  
+- **GUI prototype:** Delivered  
+- **Documentation:** Fully completed  
 - **Project ready for submission.**
+
