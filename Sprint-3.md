@@ -117,8 +117,6 @@ This sprint also aimed to finalize documentation (Wiki), consolidate retrospecti
 ![WhatsApp Bild 2025-12-05 um 01 15 47_a3c33d8f](https://github.com/user-attachments/assets/1147345d-3f56-436b-beba-aefbc95b825d)
 
 
-<img width="1600" height="1568" alt="Screenshot 2025-12-05 140747" src="https://github.com/user-attachments/assets/046ac75a-4490-4bf7-8ff9-5aff99d2f85f" />
-
 <img width="1200" height="1200" alt="photo-grid" src="https://github.com/user-attachments/assets/2c3150e4-283d-4f1c-8732-809b652fde80" />
 
 
